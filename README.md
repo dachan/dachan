@@ -1,9 +1,6 @@
 ### <a href="https://github.com/dachan/origin" target="_blank">Origin<a>
 A modern terminal replacement with focus on improving the command line experience.
 
-### <a href="https://questrade.davidchan.xyz" target="_blank">Questrade Tracker<a>
-A work-in-progress finance tool that helps track your transaction activity from Questrade.
-
 ### <a href="https://www.figma.com/community/plugin/1209701436097360077/figma-helpers" target="_blank">Figma Helpers<a>
 A set of automated Figma actions that speed up and help manage your design workflow. Launched in 2023, currently being used by 1200+ designers.
 
